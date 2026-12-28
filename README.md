@@ -8,6 +8,7 @@ También construyo herramientas personales para aprender y resolver problemas re
 
 ## Proyectos
 
+- [BOE Answer Checker](https://github.com/freadfer/boe-answer-checker): herramienta para cotejar respuestas jurídicas españolas con legislación consolidada del BOE, verificar citas literales y detectar plazos o cifras sin apoyo en la fuente.
 - [AI Governance for Lawyers in Spain](https://github.com/freadfer/ai-governance-for-lawyers-spain): guía práctica abierta sobre gobernanza de IA, secreto profesional, datos sensibles, notificaciones judiciales, certificado digital y responsabilidad humana.
 - [Garmin Personal Sync](https://github.com/freadfer/garmin-personal-sync): herramienta en Python para sincronizar datos propios de Garmin en local y generar resúmenes legibles de entrenamiento y salud, sin publicar datos personales.
 
