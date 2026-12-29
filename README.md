@@ -57,3 +57,8 @@ I build open, privacy-first tools for verifiable legal AI: costs assessment in S
 <p align="center">
   <sub>Fuentes verificables · Secreto profesional · Humano firmando</sub>
 </p>
+
+## Todos los proyectos
+
+Consulta [todos mis repositorios públicos](https://github.com/freadfer?tab=repositories) y, antes de colaborar, la [guía de colaboración](CONTRIBUTING.md).
+
