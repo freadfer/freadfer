@@ -1,31 +1,59 @@
-# Francisco Rojas Rodríguez
+<p align="center">
+  <img src="./banner.svg" alt="Francisco Rojas Rodríguez — IA jurídica con fuentes verificables, secreto profesional y humano firmando" width="100%">
+</p>
 
-Abogado en Madrid, especializado en litigación civil, mercantil y bancaria, ejecución, costas y recobro judicial. Llevo más de ocho años aplicando derecho de la Unión Europea a miles de casos y superviso la monetización de una cartera de litigios con datos e inteligencia artificial.
+<p align="center">
+  <a href="https://www.linkedin.com/in/franciscorojasrodriguez"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Francisco%20Rojas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <img alt="Madrid" src="https://img.shields.io/badge/Madrid-Espa%C3%B1a-0e4f4a?style=for-the-badge">
+  <img alt="Python" src="https://img.shields.io/badge/Python-herramientas%20locales-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="IA jurídica" src="https://img.shields.io/badge/IA%20jur%C3%ADdica-fuentes%20verificables-123a5c?style=for-the-badge">
+</p>
 
-Me interesa especialmente la gobernanza de la IA en la abogacía: cómo usar estas herramientas sin perder secreto profesional, control sobre los datos sensibles ni responsabilidad humana. La IA puede preparar borradores y detectar notificaciones, pero quien firma debe comprender, verificar y responder.
+# Hola, soy Fran
 
-También construyo herramientas personales para aprender y resolver problemas reales, con privacidad por diseño.
+Abogado en Madrid, especializado en litigación civil, mercantil y bancaria, ejecución, **tasación de costas** y recobro judicial. Llevo más de ocho años aplicando derecho de la Unión Europea a miles de casos y superviso la monetización de una cartera de litigios con datos e inteligencia artificial.
 
-## Proyectos
+Construyo herramientas abiertas para que la IA ayude sin inventar: **fuentes trazables, privacidad por diseño, secreto profesional y responsabilidad humana**. La IA puede preparar, buscar y alertar; quien firma debe comprender, verificar y responder.
 
-- [Tasación de Costas en España](https://github.com/freadfer/tasacion-costas-espana): observatorio abierto de tasación de costas, impugnación, MASC y dispersión entre órganos judiciales, con fuentes trazables y datos anonimizados; no es un baremo de honorarios.
-- [BOE Answer Checker](https://github.com/freadfer/boe-answer-checker): herramienta para cotejar respuestas jurídicas españolas con legislación consolidada del BOE, verificar citas literales y detectar plazos o cifras sin apoyo en la fuente.
-- [AI Governance for Lawyers in Spain](https://github.com/freadfer/ai-governance-for-lawyers-spain): guía práctica abierta sobre gobernanza de IA, secreto profesional, datos sensibles, notificaciones judiciales, certificado digital y responsabilidad humana.
-- [Garmin Personal Sync](https://github.com/freadfer/garmin-personal-sync): herramienta en Python para sincronizar datos propios de Garmin en local y generar resúmenes legibles de entrenamiento y salud, sin publicar datos personales.
+> Sin contexto local, no hay recomendación. Sin fuente, no hay cita.
 
-## Áreas de interés
+## Proyectos destacados
 
-- Gobernanza de la IA y Reglamento de IA de la UE
-- Protección de datos y secreto profesional
-- Legal operations, KPIs y mejora de procesos
-- Litigación civil, mercantil y bancaria
-- Derecho de consumo
-- Automatización responsable y privacidad por diseño
+| Proyecto | Qué resuelve | Para quién |
+|---|---|---|
+| ⚖️ [**Tasación de Costas en España**](https://github.com/freadfer/tasacion-costas-espana) | Observatorio abierto: ¿conformarse o discutir? Motor LEC/MASC, tercio, IVA, procurador, impugnación y criterios trazables. No es un baremo. | Abogados litigantes y despachos con cartera |
+| 🛡️ [**Anonimizador Jurídico Local**](https://github.com/freadfer/anonimizador-juridico-local) | Limpia DNI, IBAN, correos, expedientes y nombres antes de subir documentos a una IA. PDF, Excel, Word, CSV y carpetas, en local. | Abogados que usan IA con documentos reales |
+| 🧩 [**Skills para Abogados en España**](https://github.com/freadfer/skills-abogados-espana) | Skills reutilizables: auditar citas, MASC LO 1/2025, costas, notificaciones y gobernanza IA de despacho. | Usuarios de Claude y agentes jurídicos |
+| 🗓️ [**Plazos Procesales España**](https://github.com/freadfer/plazos-procesales-espana) | Días hábiles, agosto inhábil y festivos editables para plazos procesales. | Litigantes y procuradores |
+| 📚 [**BOE Answer Checker**](https://github.com/freadfer/boe-answer-checker) | Coteja respuestas jurídicas con el BOE consolidado y detecta citas o cifras sin apoyo. | Quien audita respuestas de IA |
+| 🏛️ [**AI Governance for Lawyers in Spain**](https://github.com/freadfer/ai-governance-for-lawyers-spain) | Guía práctica: secreto profesional, datos sensibles, certificado, notificaciones y humano responsable. | Despachos que adoptan IA |
+| 🏃 [**Garmin Personal Sync**](https://github.com/freadfer/garmin-personal-sync) | Sincroniza datos propios de Garmin en local, sin publicar salud ni GPS. | Corredores que cuidan su privacidad |
 
-## English
+## En qué trabajo
 
-I am a Madrid-based lawyer specialising in civil, commercial and banking litigation, enforcement, costs and debt recovery. For more than eight years I have applied EU law across thousands of cases, and I supervise litigation-portfolio monetisation using data and AI.
+- **Costas y decisión económica:** conformidad frente a impugnación, informe colegial, tiempo hasta cobrar y dispersión por plaza.
+- **Citas verificables:** BOE, CENDOJ, ECLI/ROJ, versión vigente a fecha y doctrina atribuida correctamente.
+- **Gobernanza de IA:** Reglamento de IA de la UE, AESIA, AEPD, Abogacía, secreto profesional y datos sensibles.
+- **Legal operations:** cartera, KPIs, atascos, plazos y automatización responsable.
+- **Privacidad por diseño:** herramientas locales, anonimización y minimización antes de usar IA.
 
-My current focus is AI governance for legal practice: professional secrecy, sensitive data, court notifications, digital certificates, human verification and clear accountability. I also build small privacy-first tools for real personal problems.
+## Colaboración
 
-[LinkedIn](https://www.linkedin.com/in/franciscorojasrodriguez)
+Me interesa colaborar donde el criterio jurídico español aporte de verdad:
+
+- casos de evaluación sintéticos o anonimizados de costas, MASC y citas;
+- revisión jurídica de ejemplos BOE/CENDOJ;
+- skills y MCP jurídicos con fuentes oficiales;
+- anonimización local y flujos seguros para despachos.
+
+Si estás construyendo algo parecido, abre un issue en el proyecto que encaje o escríbeme por [LinkedIn](https://www.linkedin.com/in/franciscorojasrodriguez).
+
+## English, briefly
+
+Madrid-based lawyer specialising in civil, commercial and banking litigation, enforcement, legal costs and debt recovery. For more than eight years I have applied EU law across thousands of cases and supervised litigation-portfolio monetisation using data and AI.
+
+I build open, privacy-first tools for verifiable legal AI: costs assessment in Spain, local document anonymisation, citation checking against the BOE, procedural deadlines and AI governance for law firms. No invented citations, no client data, human accountability.
+
+<p align="center">
+  <sub>Fuentes verificables · Secreto profesional · Humano firmando</sub>
+</p>
