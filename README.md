@@ -64,3 +64,14 @@ I build open, privacy-first tools for verifiable legal AI: costs assessment in S
 
 Consulta [todos mis repositorios públicos](https://github.com/freadfer?tab=repositories) y, antes de colaborar, la [guía de colaboración](CONTRIBUTING.md).
 
+
+
+---
+
+## Enlaces verificados
+
+- [LinkedIn](https://www.linkedin.com/in/franciscorojasrodriguez/)
+- [Repositorios públicos](https://github.com/freadfer?tab=repositories)
+- [Cómo colaborar](./CONTRIBUTING.md)
+
+> Los proyectos en preparación se describen sin enlace hasta que exista una versión pública revisable. Así, cada enlace de este perfil lleva a contenido accesible.
