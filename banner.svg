@@ -1,15 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Francisco Rojas Rodríguez — IA jurídica con fuentes verificables">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f2e2b"/><stop offset=".55" stop-color="#0e4f4a"/><stop offset="1" stop-color="#123a5c"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <circle cx="1040" cy="40" r="180" fill="#ffffff" opacity=".06"/>
-  <circle cx="1120" cy="270" r="140" fill="#2dd4bf" opacity=".12"/>
-  <text x="64" y="92" font-family="Georgia,serif" font-size="54" font-weight="700" fill="#ffffff">Francisco Rojas Rodríguez</text>
-  <text x="66" y="140" font-family="Arial,sans-serif" font-size="27" fill="#ccfbf1">Abogado en Madrid · Litigación civil, bancaria y costas</text>
-  <text x="66" y="196" font-family="Arial,sans-serif" font-size="24" fill="#ffffff">IA jurídica con fuentes verificables, secreto profesional</text>
-  <text x="66" y="230" font-family="Arial,sans-serif" font-size="24" fill="#ffffff">y humano firmando.</text>
-  <rect x="66" y="252" width="150" height="6" rx="3" fill="#2dd4bf"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Francisco Rojas Rodríguez — Abogado en Madrid</title>
+<desc id="desc">Litigación y costas procesales. IA jurídica con fuentes verificables, secreto profesional y humano firmando.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2523"/><stop offset=".55" stop-color="#0e4f4a"/><stop offset="1" stop-color="#123c3a"/></linearGradient><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#99f6e4" opacity=".16"/></pattern></defs>
+<rect width="1200" height="300" fill="url(#bg)"/><rect x="800" width="400" height="300" fill="url(#dots)"/>
+<!-- Motivo original: tres pilares jurídicos unidos por nodos, como un circuito -->
+<g stroke="#5eead4" stroke-width="3" opacity=".85"><path d="M884 72h216"/><path d="M884 228h216"/><path d="M916 72v156M992 72v156M1068 72v156" opacity=".55"/><path d="M916 150h76l38-38h38" fill="none" stroke="#fbbf24" stroke-width="2.5"/></g>
+<g fill="#0b2523" stroke="#99f6e4" stroke-width="3"><circle cx="916" cy="72" r="7"/><circle cx="992" cy="72" r="7"/><circle cx="1068" cy="72" r="7"/><circle cx="916" cy="228" r="7"/><circle cx="992" cy="228" r="7"/><circle cx="1068" cy="228" r="7"/></g>
+<circle cx="1068" cy="112" r="8" fill="#fbbf24"/>
+<text x="992" y="174" text-anchor="middle" font-family="Georgia,serif" font-size="64" fill="#ffffff">§</text>
+<text x="64" y="86" font-family="Georgia,'Times New Roman',serif" font-size="50" font-weight="700" fill="#ffffff">Francisco Rojas Rodríguez</text>
+<text x="66" y="130" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#ccfbf1">Abogado en Madrid · Litigación y costas procesales</text>
+<text x="66" y="186" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#ffffff">IA jurídica con fuentes verificables, secreto</text>
+<text x="66" y="220" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#ffffff">profesional y humano firmando.</text>
+<rect x="66" y="248" width="168" height="6" rx="3" fill="#2dd4bf"/><rect x="242" y="248" width="34" height="6" rx="3" fill="#fbbf24"/>
 </svg>
