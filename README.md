@@ -9,7 +9,9 @@
   <img alt="IA jurídica" src="https://img.shields.io/badge/IA%20jur%C3%ADdica-fuentes%20verificables-123a5c?style=for-the-badge">
 </p>
 
-# Hola, soy Fran
+# Francisco Rojas Rodríguez (Fran Rojas)
+
+Web: https://freadfer.github.io/
 
 Abogado en Madrid, especializado en litigación civil, mercantil y bancaria, ejecución, **tasación de costas** y recobro judicial. Llevo más de ocho años aplicando derecho de la Unión Europea a miles de casos y superviso la monetización de una cartera de litigios con datos e inteligencia artificial.
 
