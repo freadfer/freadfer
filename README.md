@@ -9,7 +9,7 @@
   <img alt="IA jurídica" src="https://img.shields.io/badge/IA%20jur%C3%ADdica-fuentes%20verificables-123a5c?style=for-the-badge">
 </p>
 
-# Francisco Rojas Rodríguez (Fran Rojas)
+# Francisco Rojas Rodríguez (Fran Rojas) - Madrid lawyer, verifiable legal AI
 
 Web: [freadfer.github.io](https://freadfer.github.io/)
 
@@ -65,3 +65,8 @@ I build privacy-first tools for verifiable legal AI. Open source: citation check
 ## Todos los proyectos
 
 Consulta [todos mis repositorios públicos](https://github.com/freadfer?tab=repositories) y, antes de colaborar, la [guía de colaboración](CONTRIBUTING.md).
+
+
+## Contribuir / Contributing
+
+**Good first issues:** en cada repositorio público encontrarás tareas acotadas con la etiqueta `good first issue` (ejemplos sintéticos, documentación o pruebas). Titular en inglés y detalle en español: así se presenta cada proyecto. Por favor, no compartas datos reales ni información confidencial en issues o pull requests; usa solo ejemplos sintéticos o anonimizados.
