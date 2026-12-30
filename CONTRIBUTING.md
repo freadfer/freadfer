@@ -1,3 +1,19 @@
+# Contributing
+
+[Versión en español](#cómo-colaborar)
+
+Thank you for your interest in these open-source legal AI projects.
+
+- Open an issue in the relevant repository before proposing a change.
+- Use synthetic or anonymised examples only. Never include personal data, client documents or anything covered by professional secrecy.
+- Back legal statements with a verifiable official source (consolidated BOE, CENDOJ or an ECLI/ROJ identifier) and the version in force on the relevant date. If a citation or figure has no source, say so.
+- Keep each pull request small, with a single purpose. Link the issue and explain how you checked the change.
+- Do not upload secrets, keys or files with sensitive data.
+
+AI can prepare and flag; whoever signs must understand, verify and answer for the result.
+
+---
+
 # Cómo colaborar
 
 Gracias por tu interés en estos proyectos abiertos de IA jurídica verificable.
