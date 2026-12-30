@@ -19,10 +19,12 @@ Construyo herramientas abiertas para que la IA ayude sin inventar: **fuentes tra
 
 ## Proyectos destacados
 
+> Los proyectos marcados «en preparación» aún no tienen repositorio público. Se enlazarán cuando se publiquen, tras revisar que no contienen datos personales ni de clientes.
+
 | Proyecto | Qué resuelve | Para quién |
 |---|---|---|
-| ⚖️ [**Tasación de Costas en España**](https://github.com/freadfer/tasacion-costas-espana) | Observatorio abierto: ¿conformarse o discutir? Motor LEC/MASC, tercio, IVA, procurador, impugnación y criterios trazables. No es un baremo. | Abogados litigantes y despachos con cartera |
-| 🛡️ [**Anonimizador Jurídico Local**](https://github.com/freadfer/anonimizador-juridico-local) | Limpia DNI, IBAN, correos, expedientes y nombres antes de subir documentos a una IA. PDF, Excel, Word, CSV y carpetas, en local. | Abogados que usan IA con documentos reales |
+| ⚖️ **Tasación de Costas en España** *(en preparación)* | Observatorio abierto: ¿conformarse o discutir? Motor LEC/MASC, tercio, IVA, procurador, impugnación y criterios trazables. No es un baremo. | Abogados litigantes y despachos con cartera |
+| 🛡️ **Anonimizador Jurídico Local** *(en preparación)* | Limpia DNI, IBAN, correos, expedientes y nombres antes de subir documentos a una IA. PDF, Excel, Word, CSV y carpetas, en local. | Abogados que usan IA con documentos reales |
 | 🧩 [**Skills para Abogados en España**](https://github.com/freadfer/skills-abogados-espana) | Skills reutilizables: auditar citas, MASC LO 1/2025, costas, notificaciones y gobernanza IA de despacho. | Usuarios de Claude y agentes jurídicos |
 | 🗓️ [**Plazos Procesales España**](https://github.com/freadfer/plazos-procesales-espana) | Días hábiles, agosto inhábil y festivos editables para plazos procesales. | Litigantes y procuradores |
 | 📚 [**BOE Answer Checker**](https://github.com/freadfer/boe-answer-checker) | Coteja respuestas jurídicas con el BOE consolidado y detecta citas o cifras sin apoyo. | Quien audita respuestas de IA |
